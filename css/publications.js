@@ -188,7 +188,7 @@ var publicationsData = {
       "venue": "2021 IEEE International Conference on Big Data (Big Data)",
       "link": "https://doi.org/10.1109/BigData52589.2021.9671488",
       "doi": "10.1109/BigData52589.2021.9671488",
-      "citationCount": 87
+      "citationCount": 88
     },
     {
       "title": "A Comparative Study of Detecting Anomalies in Time Series Data Using LSTM and TCN Models",
@@ -201,7 +201,7 @@ var publicationsData = {
       "venue": "arXiv.org",
       "link": "https://arxiv.org/abs/2112.09293",
       "doi": "10.48550/arXiv.2112.09293",
-      "citationCount": 23
+      "citationCount": 25
     },
     {
       "title": "HyPA: A Hybrid Password-Based Authentication Mechanism",
